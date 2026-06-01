@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    { "id": "Table", "label": "Table" },
+    { "id": 0, "label": "jenga" },
+    { "id": 1, "label": "jenga" },
+    { "id": 2, "label": "jenga" },
+    { "id": 3, "label": "jenga" },
+    { "id": 4, "label": "jenga" }
+  ],
+  "edges": [
+    { "from": "Table", "to": 0 },
+    { "from": "Table", "to": 1 },
+    { "from": 0, "to": 2 },
+    { "from": 0, "to": 3 },
+    { "from": 1, "to": 2 },
+    { "from": 1, "to": 3 },
+    { "from": 2, "to": 4 },
+    { "from": 3, "to": 4 }
+  ]
+}

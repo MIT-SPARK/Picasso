@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    { "id": "Table", "label": "Table" },
+    { "id": 0, "label": "jenga" },
+    { "id": 1, "label": "jenga" },
+    { "id": 2, "label": "jenga" },
+    { "id": 3, "label": "jenga" },
+    { "id": 4, "label": "jenga" },
+    { "id": 5, "label": "jenga" },
+    { "id": 6, "label": "jenga" },
+    { "id": 7, "label": "jenga" }
+  ],
+  "edges": [
+    { "from": "Table", "to": 0 },
+    { "from": "Table", "to": 1 },
+    { "from": "Table", "to": 2 },
+    { "from": "Table", "to": 3 },
+    { "from": "Table", "to": 4 },
+    { "from": "Table", "to": 5 },
+    { "from": "Table", "to": 6 },
+    { "from": "Table", "to": 7 },
+    { "from": 5, "to": 4 },
+    { "from": 4, "to": 3 },
+    { "from": 3, "to": 2 },
+    { "from": 2, "to": 1 },
+    { "from": 1, "to": 0 },
+    { "from": 0, "to": 7 },
+    { "from": 7, "to": 6 },
+    { "from": 6, "to": 5 }
+  ]
+}

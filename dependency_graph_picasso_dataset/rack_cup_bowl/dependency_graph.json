@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    { "id": "Table", "label": "Table" },
+    { "id": 0, "label": "rack" },
+    { "id": 1, "label": "cup" },
+    { "id": 2, "label": "bowl" }
+  ],
+  "edges": [
+    { "from": "Table", "to": 0 },
+    { "from": 0, "to": 1 },
+    { "from": 0, "to": 2 }
+  ]
+}

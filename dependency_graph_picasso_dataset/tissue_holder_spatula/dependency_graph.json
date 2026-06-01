@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "Table", "label": "Table" },
+    { "id": 0, "label": "tissue" },
+    { "id": 1, "label": "holder" },
+    { "id": 2, "label": "spatula" }
+  ],
+  "edges": [
+    { "from": "Table", "to": 0 },
+    { "from": "Table", "to": 1 },
+    { "from": "Table", "to": 2 },
+    { "from": 0, "to": 1 },
+    { "from": 1, "to": 2 }
+  ]
+}

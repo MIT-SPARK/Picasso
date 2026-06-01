@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "Table", "label": "Table" },
+    { "id": 0, "label": "Pan" },
+    { "id": 1, "label": "Spatula" },
+    { "id": 2, "label": "Steak" },
+    { "id": 3, "label": "Broccoli" }
+  ],
+  "edges": [
+    { "from": "Table", "to": 0 },
+    { "from": 0, "to": 1 },
+    { "from": 0, "to": 2 },
+    { "from": 0, "to": 3 }
+  ]
+}
